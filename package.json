@@ -1,6 +1,6 @@
 {
   "name": "veg-price-board",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "private": true,
   "type": "module",
   "heybox": {
@@ -32,7 +32,7 @@
     "deploy": "hb-sdk remote deploy"
   },
   "dependencies": {
-    "@heybox/hb-sdk": "^0.9.1",
+    "@heybox/hb-sdk": "^0.9.9",
     "echarts": "^5.5.0"
   },
   "devDependencies": {
